@@ -22,6 +22,7 @@
     <section class="section opening" id="horaires" aria-labelledby="hours-title">
       <p class="eyebrow">Atelier vélo participatif et solidaire</p>
       <h1 id="hours-title">Horaires de l’atelier</h1>
+      <p class="today-summary" id="today-summary" aria-live="polite">Mardi et jeudi : 17 h – 20 h. Samedi : 10 h – 13 h et 14 h – 18 h. Fermé lundi, mercredi, vendredi et dimanche.</p>
       <ul class="hours-list" aria-label="Horaires d’ouverture par jour">
         <li class="hours-item">
           <span class="day">Mardi</span>
@@ -85,5 +86,19 @@
       </div>
     </section>
   </main>
+
+  <script>
+    const hoursByDay = {
+      lundi: "Fermé",
+      mardi: "17 h – 20 h",
+      mercredi: "Fermé",
+      jeudi: "17 h – 20 h",
+      vendredi: "Fermé",
+      samedi: "10 h – 13 h et 14 h – 18 h",
+      dimanche: "Fermé"
+    };
+    const today = new Intl.DateTimeFormat("fr-FR", { weekday: "long" }).format(new Date());
+    document.getElementById("today-summary").textContent = `Aujourd’hui (${today}) : ${hoursByDay[today]}.`;
+  </script>
 </body>
 </html>
