@@ -2,49 +2,103 @@
 <html lang="fr">
 <head>
   <meta charset="utf-8">
-  <title>Bienvenue</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#ffffff">
+  <title>La Rustine — Horaires et tarifs</title>
   <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
-  <table class="page" width="980" align="center">
-    <tr>
-      <td colspan="2" class="bandeau">
-        <div class="gros-titre">BIENVENUE SUR LE SITE INTERNET DE L'ASSOCIATION LA RUSTINE !!!</div>
-        <div class="sous-titre">atelier vélo participatif et solidaire - association loi 1901 - depuis 2014</div>
-      </td>
-    </tr>
-    <tr>
-      <td class="colonne-gauche" width="200">
-        <div class="menu-titre">MENU</div>
-        <div><a href="#histoire">Notre histoire</a></div>
-        <div><a href="#occasion">Vélos</a></div>
-        <div><a href="#selle">Remise en selle</a></div>
-        <div><a href="#benevoles">Bénévoles</a></div>
-        <div><a href="#infos">Infos</a></div>
-        <br>
-        <div class="petit">Site réalisé par un bénévole en 2015. Dernière mise à jour : 2017.</div>
-      </td>
-      <td class="colonne-droite">
-        <div class="titre" id="histoire">Notre histoire</div>
-        <p>La Rustine est un atelier vélo participatif et solidaire, créé en 2014 par une bande d'amis cyclistes. C'est une association loi 1901, animée par une trentaine de bénévoles et deux salariés. À La Rustine, on ne répare pas votre vélo à votre place : on vous aide à le réparer vous-même. Vous trouvez sur place des outils, des pièces et des bénévoles qui vous montrent comment faire. Notre objectif : que chacun puisse rouler à vélo, quel que soit son budget, et apprenne à entretenir sa monture.</p>
+  <header class="site-header">
+    <a class="brand" href="index.html">La Rustine</a>
+    <nav class="main-nav" aria-label="Navigation principale">
+      <a href="#horaires">Horaires</a>
+      <a href="#tarifs">Tarifs</a>
+      <a href="#venir">Nous trouver</a>
+      <a href="infos-pratiques.html">Infos pratiques</a>
+    </nav>
+  </header>
 
-        <div class="titre" id="benevoles">Devenir bénévole</div>
-        <p>Pas besoin d'être expert en mécanique : nous vous formons. Il suffit d'aimer le vélo et le contact. Les bénévoles accueillent les adhérents, montrent les gestes, trient les pièces et préparent les vélos d'occasion. Une réunion d'accueil des nouveaux bénévoles a lieu le premier jeudi du mois, à 19 h, à l'atelier. Pour en savoir plus <a href="#infos">cliquez ici</a>.</p>
+  <main>
+    <section class="section opening" id="horaires" aria-labelledby="hours-title">
+      <p class="eyebrow">Atelier vélo participatif et solidaire</p>
+      <h1 id="hours-title">Horaires de l’atelier</h1>
+      <p class="today-summary" id="today-summary" aria-live="polite">Mardi et jeudi : 17 h – 20 h. Samedi : 10 h – 13 h et 14 h – 18 h. Fermé lundi, mercredi, vendredi et dimanche.</p>
+      <ul class="hours-list" aria-label="Horaires d’ouverture par jour">
+        <li class="hours-item">
+          <span class="day">Mardi</span>
+          <span class="hours">17 h – 20 h</span>
+        </li>
+        <li class="hours-item">
+          <span class="day">Jeudi</span>
+          <span class="hours">17 h – 20 h</span>
+        </li>
+        <li class="hours-item">
+          <span class="day">Samedi</span>
+          <span class="hours">10 h – 13 h<br>14 h – 18 h</span>
+        </li>
+        <li class="hours-item closed">
+          <span class="day">Lundi, mercredi, vendredi et dimanche</span>
+          <span class="hours">Fermé</span>
+        </li>
+      </ul>
+      <p class="opening-note">Pas besoin de rendez-vous : venez avec votre vélo.</p>
+    </section>
 
-        <div class="titre" id="occasion">Vélos d'occasion</div>
-        <p>Nous vendons des vélos reconditionnés par nos bénévoles, de 60 € à 150 €. La vente a lieu le samedi, aux horaires de l'atelier. Chaque vélo est vérifié avant la vente.</p>
+    <section class="section" id="tarifs" aria-labelledby="prices-title">
+      <p class="eyebrow">Tarifs</p>
+      <h2 id="prices-title">Venez découvrir l’atelier</h2>
+      <div class="price-list">
+        <article class="price-card featured">
+          <h3>Première visite</h3>
+          <p class="price">Gratuite</p>
+        </article>
+        <article class="price-card featured">
+          <h3>Tarif réduit (étudiants, demandeurs d’emploi)</h3>
+          <p class="price">8 € <span>par an</span></p>
+        </article>
+        <article class="price-card">
+          <h3>Adhésion annuelle</h3>
+          <p class="price">15 €</p>
+        </article>
+        <article class="price-card">
+          <h3>Pièces d’occasion</h3>
+          <p class="price">Prix libre</p>
+        </article>
+        <article class="price-card">
+          <h3>Pièces neuves</h3>
+          <p class="price">À prix coûtant</p>
+        </article>
+      </div>
+      <p class="membership-note">L’adhésion donne accès à l’atelier toute l’année, à tous les horaires d’ouverture.</p>
+      <p>À La Rustine, on ne répare pas votre vélo à votre place : on vous aide à le réparer vous-même. Vous trouvez sur place des outils, des pièces et des bénévoles qui vous montrent comment faire.</p>
+    </section>
 
-        <div class="titre" id="selle">Remise en selle</div>
-        <p>Vous n'avez pas fait de vélo depuis longtemps ? Notre atelier « Remise en selle » vous accompagne pour reprendre confiance : réglage du vélo, conseils de sécurité, premiers trajets en ville. Il a lieu un samedi par mois, de 10 h à 12 h. Gratuit pour les adhérents, sur inscription par mail ou par téléphone (<a href="#infos">cliquez ici</a>).</p>
+    <section class="section find-us" id="venir" aria-labelledby="find-title">
+      <p class="eyebrow">Nous trouver</p>
+      <h2 id="find-title">12 rue du Moyeu</h2>
+      <address>12 rue du Moyeu<br>44000 Nantes</address>
+      <p>Garage à vélos devant l’atelier.</p>
+      <a class="button-link" href="infos-pratiques.html">Consulter la page Infos pratiques</a>
+      <div class="contact-details">
+        <h3>Contact</h3>
+        <p><a href="mailto:bonjour@larustine.example">bonjour@larustine.example</a></p>
+        <p><a href="tel:+33240000000">02 40 00 00 00</a></p>
+      </div>
+    </section>
+  </main>
 
-        <div class="titre" id="infos">Infos</div>
-        <p class="petit">L'atelier est ouvert le mardi de 17 h à 20 h, le jeudi de 17 h à 20 h et le samedi de 10 h à 13 h et de 14 h à 18 h (fermé les autres jours). Pas besoin de rendez-vous : venez avec votre vélo. Adhésion annuelle : 15 € (tarif réduit étudiants et demandeurs d'emploi : 8 €). Première visite gratuite. Pièces d'occasion à prix libre, pièces neuves à prix coûtant. L'adhésion donne accès à l'atelier toute l'année, à tous les horaires d'ouverture. Adresse : 12 rue du Moyeu, 44000 Nantes. Mail : bonjour@larustine.example. Téléphone : 02 40 00 00 00. Garage à vélos devant l'atelier.</p>
-      </td>
-    </tr>
-    <tr>
-      <td colspan="2" class="pied">© La Rustine 2015 - tous droits réservés</td>
-    </tr>
-  </table>
-  <script src="js/main.js"></script>
+  <script>
+    const hoursByDay = {
+      lundi: "Fermé",
+      mardi: "17 h – 20 h",
+      mercredi: "Fermé",
+      jeudi: "17 h – 20 h",
+      vendredi: "Fermé",
+      samedi: "10 h – 13 h et 14 h – 18 h",
+      dimanche: "Fermé"
+    };
+    const today = new Intl.DateTimeFormat("fr-FR", { weekday: "long" }).format(new Date());
+    document.getElementById("today-summary").textContent = `Aujourd’hui (${today}) : ${hoursByDay[today]}.`;
+  </script>
 </body>
 </html>
